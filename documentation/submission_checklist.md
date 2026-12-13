@@ -1,0 +1,11 @@
+# Submission checklist
+- [x] Dataset and two business problems
+- [x] Data dictionary and model
+- [x] Cleaning script and validation log
+- [x] Aggregation scripts and Python results
+- [x] Recommendations, limitations and AI disclosure draft
+- [ ] Confirm source and licence
+- [ ] Confirm dataset differs from Assignment 1
+- [ ] Run MongoDB and reconcile outputs
+- [ ] Review AI disclosure and submit on LMS
+- GitHub creation excluded by request.

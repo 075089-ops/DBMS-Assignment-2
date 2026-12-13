@@ -1,0 +1,15 @@
+Field,MongoDB type,Unit,Meaning,Missing
+Date_Time,Date,timestamp,Hourly observation key,0
+Date,String,date,Calendar date,0
+Time,String,time,Clock time,0
+Total_Power_kW,Double,kW,Total measured power,1683
+Meter_Sensor_Raw,Double,not documented,Raw meter signal,366
+Solar_Gen_kW,Double,kW,Solar generation,8443
+HVAC_Load_kW,Double,kW,Heating ventilation and air conditioning load,366
+Lighting_Load_kW,Double,kW,Lighting load,366
+Appliance_Load_kW,Double,kW,Appliance load,366
+Voltage_V,Double,V,Voltage,1639
+Current_A,Double,A,Current,1642
+Grid_Frequency_Hz,Double,Hz,Grid frequency,366
+Outdoor_Temp_C,Double,°C,Outdoor temperature,366
+Humidity_pct,Double,%,Relative humidity,366

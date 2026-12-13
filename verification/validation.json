@@ -1,0 +1,27 @@
+{
+  "rows": 9357,
+  "columns": 14,
+  "duplicate_rows": 0,
+  "duplicate_timestamps": 0,
+  "invalid_timestamps": 0,
+  "non_hourly_intervals": 0,
+  "date_time_mismatches": 0,
+  "negative_power_current_voltage": 0,
+  "humidity_outside_0_100": 0,
+  "missing_by_field": {
+    "Date_Time": 0,
+    "Date": 0,
+    "Time": 0,
+    "Total_Power_kW": 1683,
+    "Meter_Sensor_Raw": 366,
+    "Solar_Gen_kW": 8443,
+    "HVAC_Load_kW": 366,
+    "Lighting_Load_kW": 366,
+    "Appliance_Load_kW": 366,
+    "Voltage_V": 1639,
+    "Current_A": 1642,
+    "Grid_Frequency_Hz": 366,
+    "Outdoor_Temp_C": 366,
+    "Humidity_pct": 366
+  }
+}

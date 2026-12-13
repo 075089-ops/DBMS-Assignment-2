@@ -1,0 +1,104 @@
+== DASHBOARD KPIs ==
+Total records: 9357
+Valid Total_Power readings: 7674
+Missing Solar readings: 8443
+Common sensor gap records: 366
+
+== SENSOR AVAILABILITY % ==
+Meter_Sensor_Raw     96.09
+Lighting_Load_kW     96.09
+HVAC_Load_kW         96.09
+Humidity_pct         96.09
+Outdoor_Temp_C       96.09
+Appliance_Load_kW    96.09
+Grid_Frequency_Hz    96.09
+Voltage_V            82.48
+Current_A            82.45
+Total_Power_kW       82.01
+Solar_Gen_kW          9.77
+
+== AVG TOTAL POWER BY HOUR (kW) ==
+Date_Time
+0     0.836
+1     0.851
+2     0.838
+3     0.846
+4     0.862
+5     1.003
+6     0.990
+7     1.232
+8     1.273
+9     1.306
+10    1.349
+11    1.432
+12    1.534
+13    1.548
+14    1.628
+15    1.619
+16    1.641
+17    1.566
+18    1.797
+19    1.722
+20    1.637
+21    1.591
+22    1.517
+23    0.988
+
+== TOP 5 PEAK HOURS ==
+Date_Time
+18    1.797
+19    1.722
+16    1.641
+20    1.637
+14    1.628
+
+== MONTHLY TOTAL kWh (valid readings) ==
+               sum  count
+Date_Time                
+2025-01     705.84    590
+2025-02     606.60    530
+2025-03     639.13    606
+2025-04     630.32    580
+2025-05     851.11    610
+2025-06    1012.48    588
+2025-07    1144.56    617
+2025-08    1071.03    614
+2025-09     845.43    598
+2025-10     682.42    626
+2025-11     604.96    572
+2025-12     726.86    636
+2026-01     602.73    507
+
+== WEEKEND vs WEEKDAY AVG kW ==
+Date_Time
+Weekday    1.319
+Weekend    1.320
+
+== AVG LOAD SPLIT (kW) ==
+HVAC_Load_kW         0.479
+Lighting_Load_kW     0.249
+Appliance_Load_kW    0.338
+HVAC_Load_kW         44.9
+Lighting_Load_kW     23.4
+Appliance_Load_kW    31.7
+
+== HVAC BY TEMP BUCKET ==
+                 mean  count
+Outdoor_Temp_C              
+[-100, 15)      0.410   2368
+[15, 20)        0.129   1755
+[20, 25)        0.123   1610
+[25, 30)        0.431   1567
+[30, 35)        1.083   1064
+[35, 100)       1.723    627
+
+== OUTAGE BLOCKS (hours, longest first) ==
+[48, 48, 36, 36, 36, 30, 30, 24, 24, 24, 18, 12]
+
+== PARTIAL DROPOUTS (sensor null while meter raw present) ==
+Total_Power_kW: 1317
+Voltage_V: 1273
+Current_A: 1276
+
+== VOLTAGE OUTSIDE 218.5-241.5 V ==
+2
